@@ -1,8 +1,8 @@
-<!-- Upload all five files from the animated-profile ZIP together to Abhi-H06/Abhi-H06. -->
+<!-- Upload all seven files from the advanced-profile ZIP together to Abhi-H06/Abhi-H06. -->
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./profile-hero-static.png" />
-    <img src="./profile-hero.gif" alt="Abhishek Hegde — CS (Data Science) engineering student. Animated red-and-orange arrows orbit a rotating 3D graphic beside a compact name panel." width="100%" />
+    <img src="./profile-hero.gif" alt="Abhishek Hegde — CS (Data Science) engineering student. A compact highlighted name panel beside a rotating sculptural 3D ribbon, glowing particle orbits, and moving red-and-orange arrows." width="100%" />
   </picture>
 </p>
 
@@ -14,9 +14,9 @@
 
 ## 01 · About
 
-I'm **Abhishek Hegde**, a CS (Data Science) engineering student based in **Bengaluru, India**. I build Python projects to explore machine learning, financial fraud detection, and digital security.
+I'm **Abhishek Hegde**, a CS (Data Science) engineering student based in **Bengaluru, India**. I build Python projects to explore **machine learning, data analysis, and digital security**.
 
-My interests sit where **data science, cybersecurity, meet. I enjoy turning what I learn into working projects and understanding how the pieces fit together.
+My focus is **data science and cybersecurity**. I enjoy turning ideas into working software, understanding how systems connect, and making complex results easier to explain.
 
 ## 02 · Featured project
 
@@ -24,11 +24,11 @@ My interests sit where **data science, cybersecurity, meet. I enjoy turning what
 <tr>
 <td>
 
-<img src="https://img.shields.io/badge/FINTECH%20%2F%20CYBERSECURITY-C72C38?style=flat-square" alt="Fintech and cybersecurity" /> <img src="https://img.shields.io/badge/EDUCATIONAL%20PROTOTYPE-17171C?style=flat-square" alt="Educational prototype" />
+<img src="https://img.shields.io/badge/DATA%20SCIENCE%20%2F%20CYBERSECURITY-C72C38?style=flat-square" alt="Data science and cybersecurity" /> <img src="https://img.shields.io/badge/EDUCATIONAL%20PROTOTYPE-17171C?style=flat-square" alt="Educational prototype" />
 
 <h3>FraudShield AI NEXUS</h3>
 
-<p>A financial fraud detection and cybersecurity project built for learning, using <strong>simulated transactions</strong>.</p>
+<p>A machine learning and cybersecurity project that explores fraud detection using <strong>simulated transactions</strong>.</p>
 
 <ul>
   <li><strong>Understand risk:</strong> machine learning fraud assessment with SHAP explanations.</li>
@@ -47,8 +47,8 @@ My interests sit where **data science, cybersecurity, meet. I enjoy turning what
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./motion-divider-static.png" />
-    <img src="./motion-divider.gif" alt="" width="100%" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="./particle-flow-static.png" />
+    <img src="./particle-flow.gif" alt="" width="100%" />
   </picture>
 </p>
 
