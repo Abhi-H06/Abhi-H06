@@ -1,147 +1,124 @@
-<!-- ======================= HEADER ======================= -->
-<div align="center">
+<!-- Upload README.md and profile-banner.png together to the root of Abhi-H06/Abhi-H06. -->
+<p align="center">
+  <img src="./profile-banner.png" alt="Abhishek Hegde — Data Science and Cybersecurity. Building with data. Thinking about security." width="100%" />
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:00f5d4&height=240&section=header&text=ABHISHEK%20HEGDE&fontSize=64&fontColor=00f5d4&animation=twinkling&fontAlignY=40&desc=Data%20Science%20%E2%80%A2%20Python%20%E2%80%A2%20Cyber%20Security&descAlignY=62&descSize=20" alt="Abhishek Hegde — Data Science, Python and Cyber Security" width="100%"/>
+<p align="center">
+  <a href="https://github.com/Abhi-H06/FraudShield-AI-NEXUS"><img src="https://img.shields.io/badge/Explore%20my%20work-C72C38?style=for-the-badge&amp;logo=github&amp;logoColor=FFFFFF" alt="Explore my work" /></a>
+  <a href="https://www.linkedin.com/in/abhishek-hegde-782b55378"><img src="https://img.shields.io/badge/LinkedIn-17171C?style=for-the-badge&amp;logo=linkedin&amp;logoColor=FF8A3D" alt="LinkedIn" /></a>
+  <a href="mailto:abhishekbommar247841@gmail.com"><img src="https://img.shields.io/badge/Email-17171C?style=for-the-badge&amp;logo=gmail&amp;logoColor=FF8A3D" alt="Email" /></a>
+</p>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00F5D4&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Abhishek+Hegde+%F0%9F%91%8B;CS+%E2%80%94+Data+Science+Engineering+Student;Turning+data+into+decisions+%F0%9F%93%8A;Breaking+things+ethically%2C+to+secure+them+%F0%9F%94%90;Python+%7C+ML+%7C+Cyber+Security" alt="Typing SVG" />
-</a>
+## 01 · About
 
-![Profile Views](https://komarev.com/ghpvc/?username=Abhi-H06&label=PROFILE+VIEWS&color=00f5d4&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/Abhi-H06?style=for-the-badge&logo=github&color=302b63)
+I'm **Abhishek Hegde**, a CS (Data Science) engineering student based in **Bengaluru, India**. I build Python projects to explore machine learning, financial fraud detection, and digital security.
 
-</div>
+My interests sit where **data science, cybersecurity, and fintech** meet. I enjoy turning what I learn into working projects and understanding how the pieces fit together.
 
----
+## 02 · Featured project
 
-## 🧑‍💻 About Me
+<table>
+<tr>
+<td>
 
-```python
-class AbhishekHegde:
-    def __init__(self):
-        self.name      = "Abhishek Hegde"
-        self.role      = "CS (Data Science) Engineering Student"
-        self.location  = "Bengaluru, India 🇮🇳"
-        self.core      = ["Data Science", "Python", "IT Systems"]
-        self.passion   = "Ethical Hacking & Cyber Security"
-        self.mindset   = ["Curious", "Analytical", "Always learning"]
+<img src="https://img.shields.io/badge/FINTECH%20%2F%20CYBERSECURITY-C72C38?style=flat-square" alt="Fintech and cybersecurity" /> <img src="https://img.shields.io/badge/EDUCATIONAL%20PROTOTYPE-17171C?style=flat-square" alt="Educational prototype" />
 
-    def current_focus(self):
-        return [
-            "📊 Building data-driven projects with Python",
-            "🤖 Machine Learning & Data Analysis",
-            "🛡️ Practising on TryHackMe / HackTheBox / CTFs",
-            "🧠 Applying data science to threat detection",
-        ]
+<h3>FraudShield AI NEXUS</h3>
 
-    def fun_fact(self):
-        return "I analyse data by day and hunt vulnerabilities by night 🌙"
+<p>A financial fraud detection and cybersecurity project built for learning, using <strong>simulated transactions</strong>.</p>
 
-me = AbhishekHegde()
-print(me.fun_fact())
-```
+<ul>
+  <li><strong>Understand risk:</strong> machine learning fraud assessment with SHAP explanations.</li>
+  <li><strong>Investigate activity:</strong> transaction dashboards, fraud network analysis, and incident management.</li>
+  <li><strong>Connect the system:</strong> a FastAPI backend, React interface, role-based access, and audit logging.</li>
+  <li><strong>Explore local AI:</strong> an optional assistant powered by Ollama.</li>
+</ul>
 
-> 💡 I am learning to combine **Data Science** and **Cyber Security** to understand threats and build safer systems.
+<p><code>Python</code> <code>FastAPI</code> <code>React</code> <code>SQLite</code> <code>XGBoost</code> <code>Scikit-learn</code> <code>SHAP</code></p>
 
----
+<p><a href="https://github.com/Abhi-H06/FraudShield-AI-NEXUS"><img src="https://img.shields.io/badge/View%20repository-C72C38?style=for-the-badge&amp;logo=github&amp;logoColor=FFFFFF" alt="View repository" /></a></p>
 
-## 🛠️ Technologies & Tools
+</td>
+</tr>
+</table>
 
-<div align="center">
+## 03 · Technologies & tools
 
-**Data Science**
+**DATA & MACHINE LEARNING**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+<p>
+<img src="https://img.shields.io/badge/Python-17171C?style=for-the-badge&amp;logo=python&amp;logoColor=EF3E46" alt="Python" />
+<img src="https://img.shields.io/badge/SQL-17171C?style=for-the-badge" alt="SQL" />
+<img src="https://img.shields.io/badge/Pandas-17171C?style=for-the-badge&amp;logo=pandas&amp;logoColor=EF3E46" alt="Pandas" />
+<img src="https://img.shields.io/badge/NumPy-17171C?style=for-the-badge&amp;logo=numpy&amp;logoColor=EF3E46" alt="NumPy" />
+<img src="https://img.shields.io/badge/Scikit--learn-17171C?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=EF3E46" alt="Scikit-learn" />
+</p>
 
-**Cyber Security**
+**SOFTWARE & SYSTEMS**
 
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596cd?style=for-the-badge&logo=metasploit&logoColor=white)
-![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)
+<p>
+<img src="https://img.shields.io/badge/FastAPI-17171C?style=for-the-badge&amp;logo=fastapi&amp;logoColor=FF8A3D" alt="FastAPI" />
+<img src="https://img.shields.io/badge/React-17171C?style=for-the-badge&amp;logo=react&amp;logoColor=FF8A3D" alt="React" />
+<img src="https://img.shields.io/badge/SQLite-17171C?style=for-the-badge&amp;logo=sqlite&amp;logoColor=FF8A3D" alt="SQLite" />
+<img src="https://img.shields.io/badge/Git-17171C?style=for-the-badge&amp;logo=git&amp;logoColor=FF8A3D" alt="Git" />
+<img src="https://img.shields.io/badge/Linux-17171C?style=for-the-badge&amp;logo=linux&amp;logoColor=FF8A3D" alt="Linux" />
+</p>
 
-**Tools & Systems**
+**SECURITY PRACTICE**
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-</div>
+<p>
+<img src="https://img.shields.io/badge/Wireshark-17171C?style=for-the-badge&amp;logo=wireshark&amp;logoColor=EF3E46" alt="Wireshark" />
+<img src="https://img.shields.io/badge/Nmap-17171C?style=for-the-badge" alt="Nmap" />
+<img src="https://img.shields.io/badge/Burp%20Suite-17171C?style=for-the-badge&amp;logo=burpsuite&amp;logoColor=EF3E46" alt="Burp Suite" />
+<img src="https://img.shields.io/badge/Kali%20Linux-17171C?style=for-the-badge&amp;logo=kalilinux&amp;logoColor=EF3E46" alt="Kali Linux" />
+</p>
 
 <details>
-<summary>More languages, platforms, and design tools</summary>
+<summary>More languages, platforms, and tools</summary>
 
-`C` `C++` `R` `AWS` `Node.js` `Apache` `MongoDB` `MySQL` `Figma` `Adobe` `Canva` `GitLab`
+- **Languages:** C, C++, R.
+- **Data & development:** Matplotlib, Jupyter, XGBoost, SHAP, VS Code, GitHub, GitLab.
+- **Web, databases & cloud:** Node.js, Apache, MySQL, MongoDB, AWS.
+- **Security labs:** Metasploit, TryHackMe, HackTheBox.
+- **Design:** Figma, Adobe, Canva.
 
 </details>
 
----
+## 04 · Currently learning
 
-## 📊 GitHub Stats
+- Strengthening machine learning foundations and model evaluation.
+- Practising network analysis and security testing in lab environments.
+- Exploring how data science can support threat detection.
+- Improving problem-solving skills and building more complete software projects.
 
-<div align="center">
+## 05 · GitHub activity
 
-<img width="49%" src="https://github-readme-stats.shion.dev/api?username=Abhi-H06&theme=tokyonight&hide_border=true" alt="Abhishek Hegde's GitHub statistics" />
-<img width="49%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Abhi-H06&layout=compact&theme=tokyonight&hide_border=true" alt="Languages used in Abhishek Hegde's public repositories" />
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=Abhi-H06&amp;show_icons=true&amp;hide_rank=true&amp;bg_color=101014&amp;title_color=EF3E46&amp;text_color=DEDAD7&amp;icon_color=FF8A3D&amp;border_color=343039&amp;border_radius=12" alt="Abhishek Hegde&#x27;s GitHub statistics" width="420" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Abhi-H06&amp;layout=compact&amp;langs_count=6&amp;bg_color=101014&amp;title_color=EF3E46&amp;text_color=DEDAD7&amp;icon_color=FF8A3D&amp;border_color=343039&amp;border_radius=12" alt="Languages used in public repositories" width="420" />
+</p>
 
-<img width="70%" src="https://streak-stats.demolab.com/?user=Abhi-H06&theme=tokyonight&hide_border=true" alt="Abhishek Hegde's GitHub contribution streak" />
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Abhi-H06&amp;theme=dark&amp;background=101014&amp;border=343039&amp;stroke=343039&amp;ring=EF3E46&amp;fire=FF8A3D&amp;currStreakNum=F3F0ED&amp;currStreakLabel=FF8A3D&amp;sideNums=F3F0ED&amp;sideLabels=DEDAD7&amp;dates=AAA4A8&amp;border_radius=12&amp;timezone=Asia%2FKolkata" alt="Abhishek Hegde&#x27;s GitHub contribution streak" width="680" />
+</p>
 
-</div>
+<p align="center">
+  <a href="https://github.com/Abhi-H06?tab=repositories">Browse repositories</a> · <a href="https://github.com/Abhi-H06">View contribution history</a>
+</p>
 
----
+## 06 · Connect
 
-## 🚀 Featured Project
+Find me on LinkedIn, explore my repositories, or reach out by email.
 
-### 🛡️ [FraudShield AI NEXUS](https://github.com/Abhi-H06/FraudShield-AI-NEXUS)
+<p>
+  <a href="https://www.linkedin.com/in/abhishek-hegde-782b55378"><img src="https://img.shields.io/badge/LinkedIn-C72C38?style=for-the-badge&amp;logo=linkedin&amp;logoColor=FFFFFF" alt="LinkedIn" /></a>
+  <a href="mailto:abhishekbommar247841@gmail.com"><img src="https://img.shields.io/badge/Email-17171C?style=for-the-badge&amp;logo=gmail&amp;logoColor=FF8A3D" alt="Email" /></a>
+  <a href="https://github.com/Abhi-H06"><img src="https://img.shields.io/badge/GitHub-17171C?style=for-the-badge&amp;logo=github&amp;logoColor=FF8A3D" alt="GitHub" /></a>
+  <a href="https://discord.com/users/778984538525270017"><img src="https://img.shields.io/badge/Discord-17171C?style=for-the-badge&amp;logo=discord&amp;logoColor=EF3E46" alt="Discord" /></a>
+  <a href="https://x.com/Abhi061v"><img src="https://img.shields.io/badge/X-17171C?style=for-the-badge&amp;logo=x&amp;logoColor=EF3E46" alt="X" /></a>
+</p>
 
-An educational financial fraud detection and cybersecurity platform built with simulated transactions.
-
-- Transaction monitoring and machine learning fraud-risk assessment.
-- Explainable predictions using SHAP.
-- Interactive dashboards, fraud network analysis, and incident management.
-- Role-based authentication and security audit logging.
-- Optional local AI assistant through Ollama.
-
-**Built with:** `Python` `FastAPI` `React` `SQLite` `XGBoost` `Scikit-learn` `SHAP`
-
-[Explore the project →](https://github.com/Abhi-H06/FraudShield-AI-NEXUS)
-
----
-
-## 🎯 Roadmap
-
-- [x] Python programming fundamentals
-- [x] Data analysis & visualisation
-- [ ] Machine Learning & Deep Learning
-- [ ] CEH / CompTIA Security+ / eJPT
-- [ ] Bug bounty & CTF competitions
-- [ ] ML-powered intrusion detection project
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishek-hegde-782b55378)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhishekbommar247841@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abhi-H06)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/778984538525270017)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Abhi061v)
-
-```text
-"The only truly secure system is one that is powered off." 🔐
-```
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5d4,50:302b63,100:0f0c29&height=120&section=footer" alt="" width="100%"/>
-
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Abhi-H06&amp;label=Profile+views&amp;color=C72C38&amp;style=flat-square" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/Abhi-H06?label=Followers&amp;style=flat-square&amp;logo=github&amp;color=C72C38&amp;labelColor=17171C" alt="GitHub followers" />
+</p>
