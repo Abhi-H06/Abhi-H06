@@ -1,14 +1,14 @@
 <!-- ======================= HEADER ======================= -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:00f5d4&height=240&section=header&text=ABHISHEK%20HEGDE&fontSize=64&fontColor=00f5d4&animation=twinkling&fontAlignY=40&desc=Data%20Science%20%E2%80%A2%20Python%20%E2%80%A2%20Cyber%20Security&descAlignY=62&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:00f5d4&height=240&section=header&text=ABHISHEK%20HEGDE&fontSize=64&fontColor=00f5d4&animation=twinkling&fontAlignY=40&desc=Data%20Science%20%E2%80%A2%20Python%20%E2%80%A2%20Cyber%20Security&descAlignY=62&descSize=20" alt="Abhishek Hegde — Data Science, Python and Cyber Security" width="100%"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00F5D4&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Abhishek+Hegde+%F0%9F%91%8B;CS+%E2%80%94+Data+Science+Engineering+Student;Turning+data+into+decisions+%F0%9F%93%8A;Breaking+things+ethically%2C+to+secure+them+%F0%9F%94%90;Python+%7C+ML+%7C+Cyber+Security" alt="Typing SVG" />
 </a>
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE+VIEWS&color=00f5d4&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/YOUR_USERNAME?style=for-the-badge&logo=github&color=302b63)
+![Profile Views](https://komarev.com/ghpvc/?username=Abhi-H06&label=PROFILE+VIEWS&color=00f5d4&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/Abhi-H06?style=for-the-badge&logo=github&color=302b63)
 
 </div>
 
@@ -41,22 +41,11 @@ me = AbhishekHegde()
 print(me.fun_fact())
 ```
 
-> 💡 **What makes me different?** I sit at the intersection of **Data Science** and **Cyber Security**, using data to *find* threats and security thinking to *protect* data.
+> 💡 I am learning to combine **Data Science** and **Cyber Security** to understand threats and build safer systems.
 
 ---
 
-## 🧊 My GitHub in 3D
-
-<div align="center">
-
-<!-- Generated automatically by the workflow in .github/workflows/profile-3d.yml -->
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="Abhishek Hegde 3D Contribution Graph" width="100%"/>
-
-</div>
-
----
-
-## 🛠️ Tech Arsenal
+## 🛠️ Technologies & Tools
 
 <div align="center">
 
@@ -88,28 +77,43 @@ print(me.fun_fact())
 
 </div>
 
+<details>
+<summary>More languages, platforms, and design tools</summary>
+
+`C` `C++` `R` `AWS` `Node.js` `Apache` `MongoDB` `MySQL` `Figma` `Adobe` `Canva` `GitLab`
+
+</details>
+
 ---
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
+<img width="49%" src="https://github-readme-stats.shion.dev/api?username=Abhi-H06&theme=tokyonight&hide_border=true" alt="Abhishek Hegde's GitHub statistics" />
+<img width="49%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Abhi-H06&layout=compact&theme=tokyonight&hide_border=true" alt="Languages used in Abhishek Hegde's public repositories" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
+<img width="70%" src="https://streak-stats.demolab.com/?user=Abhi-H06&theme=tokyonight&hide_border=true" alt="Abhishek Hegde's GitHub contribution streak" />
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Featured Project
 
-| Project | Description | Tech |
-|---|---|---|
-| 🔍 **Project One** | Replace with a data science project (e.g. prediction model) | `Python` `Pandas` `Scikit-learn` |
-| 🛡️ **Project Two** | Replace with a security tool (e.g. port scanner, log analyser) | `Python` `Scapy` `Nmap` |
-| 📈 **Project Three** | Replace with a dashboard / visualisation project | `Python` `Matplotlib` `Streamlit` |
+### 🛡️ [FraudShield AI NEXUS](https://github.com/Abhi-H06/FraudShield-AI-NEXUS)
+
+An educational financial fraud detection and cybersecurity platform built with simulated transactions.
+
+- Transaction monitoring and machine learning fraud-risk assessment.
+- Explainable predictions using SHAP.
+- Interactive dashboards, fraud network analysis, and incident management.
+- Role-based authentication and security audit logging.
+- Optional local AI assistant through Ollama.
+
+**Built with:** `Python` `FastAPI` `React` `SQLite` `XGBoost` `Scikit-learn` `SHAP`
+
+[Explore the project →](https://github.com/Abhi-H06/FraudShield-AI-NEXUS)
 
 ---
 
@@ -124,47 +128,20 @@ print(me.fun_fact())
 
 ---
 
-## 🐍 Contribution Snake
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-snake-dark.svg" alt="snake animation" width="100%"/>
-</div>
-
----
-
 ## 🤝 Let's Connect
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-00f5d4?style=for-the-badge&logo=vercel&logoColor=black)](https://YOUR_PORTFOLIO.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishek-hegde-782b55378)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhishekbommar247841@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abhi-H06)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/778984538525270017)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Abhi061v)
 
 ```text
 "The only truly secure system is one that is powered off." 🔐
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5d4,50:302b63,100:0f0c29&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5d4,50:302b63,100:0f0c29&height=120&section=footer" alt="" width="100%"/>
 
 </div>
-
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.com/users/778984538525270017) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/abhishek-hegde-782b55378) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@Abhi061v) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abhishekbommar247841@gmail.com) 
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Abhi-H06&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Abhi-H06&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Abhi-H06&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Abhi-H06&limit=5&theme=shadow_red&combine_all_yearly_contributions=true)
-
----
-[![](https://komarev.com/ghpvc/?username=Abhi-H06&icon=8&color=4)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
