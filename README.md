@@ -1,6 +1,9 @@
-<!-- Upload README.md and profile-banner.png together to the root of Abhi-H06/Abhi-H06. -->
+<!-- Upload all five files from the animated-profile ZIP together to Abhi-H06/Abhi-H06. -->
 <p align="center">
-  <img src="./profile-banner.png" alt="Abhishek Hegde — Data Science and Cybersecurity. Building with data. Thinking about security." width="100%" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./profile-hero-static.png" />
+    <img src="./profile-hero.gif" alt="Abhishek Hegde — CS (Data Science) engineering student. Animated red-and-orange arrows orbit a rotating 3D graphic beside a compact name panel." width="100%" />
+  </picture>
 </p>
 
 <p align="center">
@@ -41,6 +44,13 @@ My interests sit where **data science, cybersecurity, and fintech** meet. I enjo
 </td>
 </tr>
 </table>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./motion-divider-static.png" />
+    <img src="./motion-divider.gif" alt="" width="100%" />
+  </picture>
+</p>
 
 ## 03 · Technologies & tools
 
@@ -94,16 +104,23 @@ My interests sit where **data science, cybersecurity, and fintech** meet. I enjo
 ## 05 · GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=Abhi-H06&amp;show_icons=true&amp;hide_rank=true&amp;bg_color=101014&amp;title_color=EF3E46&amp;text_color=DEDAD7&amp;icon_color=FF8A3D&amp;border_color=343039&amp;border_radius=12" alt="Abhishek Hegde&#x27;s GitHub statistics" width="420" />
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Abhi-H06&amp;layout=compact&amp;langs_count=6&amp;bg_color=101014&amp;title_color=EF3E46&amp;text_color=DEDAD7&amp;icon_color=FF8A3D&amp;border_color=343039&amp;border_radius=12" alt="Languages used in public repositories" width="420" />
+  <img src="https://github-readme-stats.shion.dev/api?username=Abhi-H06&amp;show_icons=true&amp;hide_rank=true&amp;bg_color=101014&amp;title_color=EF3E46&amp;text_color=DEDAD7&amp;icon_color=FF8A3D&amp;border_color=343039&amp;border_radius=12&amp;disable_animations=true" alt="Abhishek Hegde&#x27;s GitHub statistics" width="390" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Abhi-H06&amp;layout=compact&amp;langs_count=6&amp;bg_color=101014&amp;title_color=EF3E46&amp;text_color=DEDAD7&amp;icon_color=FF8A3D&amp;border_color=343039&amp;border_radius=12&amp;disable_animations=true" alt="Languages used in public repositories" width="390" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Abhi-H06&amp;theme=dark&amp;background=101014&amp;border=343039&amp;stroke=343039&amp;ring=EF3E46&amp;fire=FF8A3D&amp;currStreakNum=F3F0ED&amp;currStreakLabel=FF8A3D&amp;sideNums=F3F0ED&amp;sideLabels=DEDAD7&amp;dates=AAA4A8&amp;border_radius=12&amp;timezone=Asia%2FKolkata" alt="Abhishek Hegde&#x27;s GitHub contribution streak" width="680" />
+  <img src="https://streak-stats.demolab.com/?user=Abhi-H06&amp;theme=dark&amp;background=101014&amp;border=343039&amp;stroke=343039&amp;ring=EF3E46&amp;fire=FF8A3D&amp;currStreakNum=F3F0ED&amp;currStreakLabel=FF8A3D&amp;sideNums=F3F0ED&amp;sideLabels=DEDAD7&amp;dates=AAA4A8&amp;border_radius=12&amp;timezone=Asia%2FKolkata&amp;disable_animations=true" alt="Abhishek Hegde&#x27;s GitHub contribution streak" width="680" />
 </p>
 
 <p align="center">
   <a href="https://github.com/Abhi-H06?tab=repositories">Browse repositories</a> · <a href="https://github.com/Abhi-H06">View contribution history</a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./motion-divider-static.png" />
+    <img src="./motion-divider.gif" alt="" width="100%" />
+  </picture>
 </p>
 
 ## 06 · Connect
