@@ -16,7 +16,7 @@
 
 I'm **Abhishek Hegde**, a CS (Data Science) engineering student based in **Bengaluru, India**. I build Python projects to explore machine learning, financial fraud detection, and digital security.
 
-My interests sit where **data science, cybersecurity, and fintech** meet. I enjoy turning what I learn into working projects and understanding how the pieces fit together.
+My interests sit where **data science, cybersecurity, meet. I enjoy turning what I learn into working projects and understanding how the pieces fit together.
 
 ## 02 · Featured project
 
